@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Namma Kadai</title>
+  <head>
+  <style>
+    /* Targets any button inside the navbar */
+    .navbar button {
+      background-color: transparent;
+      border: none;
+      color: white;
+      font-size: 16px;
+      padding: 10px 15px;
+      cursor: pointer;
+      transition: background-color 0.3s, color 0.3s;
+      font-family: inherit;
+    }
+
+    .navbar button:hover {
+      background-color: #fff;
+      color: #4B0082;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+
+
+  <!-- CSS MODULES -->
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="navbar.css">
+  <link rel="stylesheet" href="promo.css">
+  <link rel="stylesheet" href="hero.css">
+</head>
+<body>
+
+  <!-- NAVBAR MODULE -->
+  <header class="navbar">
+  <div class="nav-container">
+    <div class="logo">DHARU</div>
+
+    <button class="menu-toggle">☰</button>
+
+    <ul class="nav-links">
+  <li><button onclick="window.location.href='categories.html'">Categories</button></li>
+  <li><button onclick="window.location.href='about.html'">About</button></li>
+  <li><button onclick="window.location.href='contact.html'">Contact</button></li>
+ 
+</ul>
+
+
+  </div>
+</header>
+
+
+
+  <!-- PROMO BAR MODULE -->
+  <section class="promo-bar">
+    Free shipping on orders over $50 amount
+  </section>
+
+  <!-- HERO MODULE -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Essentials at your doorstep</h1>
+<p>Shop fresh snacks, beverages, and personal care products at affordable prices. Simple ordering, reliable quality, and fast delivery.</p>
+
+    </div>
+  </section>
+
+</body>
+</html>
